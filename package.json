@@ -1,0 +1,19 @@
+{
+  "name": "follow-up-queue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts 2026-03-31",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "date-fns": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
